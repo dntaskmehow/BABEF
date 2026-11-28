@@ -121,7 +121,7 @@ ruby bitcoinj_c2.rb
 
 ----------------------------------------
 
-## / RESEARCH FOCUS /
+##RESEARCH FOCUS 
 
 The project is intended to:
 
@@ -134,12 +134,12 @@ This repo is structured as a red-team / security research showcase and is intend
 
 ----------------------------------------
 
-## / DISCLAIMER /
+##DISCLAIMER
 
 This repository is for security research, red-team validation, and defensive assessment in environments where such activities are explicitly authorized. Use responsibly and in accordance with applicable law and governance policies. Researcher dontaskmehow is not responsible!
 
 ----------------------------------------
 
-## / STATUS /
+##STATUS
 
 `BABEF` is a bitcoinj-focused exploitation framework centered on **CVE-2026-44714**, designed to surface the impact of signature verification weaknesses in wallet and payment systems.
